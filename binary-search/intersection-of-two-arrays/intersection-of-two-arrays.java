@@ -8,7 +8,7 @@ import java.util.Set;
 public class Solution {
 
   public int[] intersection(int[] nums1, int[] nums2) {
-     Set<Integer> set = new HashSet<>();
+     Set<Integer> smallerValues = new HashSet<>();
         Set<Integer> common = new HashSet<>();
 
         int[] smaller;
@@ -23,11 +23,11 @@ public class Solution {
         }
 
         for (int num : smaller) {
-            set.add(num);
+            smallerValues.add(num);
         }
 
         for (int num : larger) {
-            if (set.contains(num)) {
+            if (smallerValues.contains(num)) {
                 common.add(num);
             }
         }
