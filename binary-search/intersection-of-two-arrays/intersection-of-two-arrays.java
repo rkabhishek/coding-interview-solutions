@@ -8,19 +8,30 @@ import java.util.Set;
 public class Solution {
 
   public int[] intersection(int[] nums1, int[] nums2) {
-    Set<Integer> common = new HashSet<>();
-    
-    Set<Integer> set = new HashSet<>();
-    for (int num : nums1) {
-        set.add(num);
-    }
+     Set<Integer> set = new HashSet<>();
+        Set<Integer> common = new HashSet<>();
 
-    for (int num : nums2) {
-        if (set.contains(num)) {
-            common.add(num);
+        int[] smaller;
+        int[] larger;
+
+        if (nums1.length < nums2.length) {
+            smaller = nums1;
+            larger = nums2;
+        } else {
+            smaller = nums2;
+            larger = nums1;
         }
-    }
 
-    return common.stream().mapToInt(Integer::intValue).toArray();
+        for (int num : smaller) {
+            set.add(num);
+        }
+
+        for (int num : larger) {
+            if (set.contains(num)) {
+                common.add(num);
+            }
+        }
+        
+        return common.stream().mapToInt(Integer::intValue).toArray();
   }
 }
