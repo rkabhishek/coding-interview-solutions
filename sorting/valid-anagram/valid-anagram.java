@@ -10,24 +10,12 @@ public class Solution {
             return false;
     }
 
-    int len = s.length();
+    char[] sArray = s.toCharArray();
+    char[] tArray = t.toCharArray();
 
-    int[] sCount = new int[26];
-    int[] tCount = new int[26];
+    Arrays.sort(sArray);
+    Arrays.sort(tArray);
 
-    for (int i = 0; i < len; i++) {
-        char charS = s.charAt(i);
-        char charT = t.charAt(i);
-        sCount[charS - 'a']++;
-        tCount[charT - 'a']++;
-    }
-
-    for (int i = 0; i < 26; i++) {
-        if (sCount[i] != tCount[i]) {
-            return false;
-        }
-    }
-    
-    return true;
+    return Arrays.equals(sArray, tArray);
   }
 }
