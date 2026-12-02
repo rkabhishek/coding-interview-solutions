@@ -5,14 +5,14 @@
 public class Solution {
   public int reverse(int input) {
 
-    int reverse = 0;
+    int result = 0;
 
     while (input > 0) {
       int rem = input % 10;
-      reverse = reverse * 10 + rem;
+      result = result * 10 + rem;
       input = input / 10;
     }
 
-    return reverse;
+    return result;
   }
 }
