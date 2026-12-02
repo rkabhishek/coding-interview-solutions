@@ -1,15 +1,16 @@
 // Binary search (Binary search, Easy)
 // https://firecode.io/problems/java/binary-search?ref=gh
-// Solved 2026-11-28
+// Solved 2026-12-03
 
 public class Solution {
   public Boolean binarySearch(int[] arr, int n) {
+
     int low = 0;
     int high = arr.length - 1;
 
     while (low <= high) {
       int mid = (low + high) / 2;
-      
+
       if (arr[mid] == n) {
         return true;
       } else if (arr[mid] < n) {
@@ -20,6 +21,5 @@ public class Solution {
     }
 
     return false;
-
   }
 }
