@@ -8,17 +8,17 @@ import java.util.Map;
 public class Solution {
   public int uniqueNumber(int[] arr) {
     Map<Integer, Integer> counts = new HashMap<>();
-    for (int num : arr) {
-        counts.put(num, counts.getOrDefault(num, 0) + 1);
-    }
+      for (int num : arr) {
+          counts.put(num, counts.getOrDefault(num, 0) + 1);
+      }
 
-    for (int num : arr) {
-        if (counts.get(num) == 1) {
-            return num;
-        }
-    }
+      for (int num : arr) {
+          if (counts.get(num) == 1) {
+              return num;
+          }
+      }
 
-    throw new IllegalArgumentException("Array must have exactly one unique number");
+      throw new IllegalArgumentException("Array must have exactly one unique number");
 
   }
 }
