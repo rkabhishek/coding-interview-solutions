@@ -6,14 +6,15 @@ I practice on [Firecode](https://firecode.io/?ref=gh), which brings problems bac
 
 ## Progress
 
-13 problems solved · Easy 13 · Medium 0 · Hard 0
-Languages: Java 13 · Patterns: 9 · Last solved: 2026-12-03
+14 problems solved · Easy 14 · Medium 0 · Hard 0
+Languages: Java 14 · Patterns: 9 · Last solved: 2026-12-03
 
 ## Solved problems
 
 | Problem | Pattern | Difficulty | Language | Solution |
 |---|---|---|---|---|
 | [Max Consecutive Ones](https://firecode.io/problems/java/max-consecutive-ones?ref=gh) | Array | Easy | Java | [max-consecutive-ones.java](array/max-consecutive-ones/max-consecutive-ones.java) |
+| [Unique Number](https://firecode.io/firelogs/problems/13-find-the-unique-number?ref=gh) | Array | Easy | Java | [unique-number.java](array/unique-number/unique-number.java) |
 | [Binary search](https://firecode.io/firelogs/problems/4-binary-search?ref=gh) | Binary search | Easy | Java | [binary-search.java](binary-search/binary-search/binary-search.java) |
 | [Intersection of Two Arrays](https://firecode.io/problems/java/intersection-of-two-arrays?ref=gh) | Binary search | Easy | Java | [intersection-of-two-arrays.java](binary-search/intersection-of-two-arrays/intersection-of-two-arrays.java) |
 | [Number of 1 Bits](https://firecode.io/firelogs/problems/338-counting-set-bits-in-binary?ref=gh) | Bit manipulation | Easy | Java | [number-of-1-bits.java](bit-manipulation/number-of-1-bits/number-of-1-bits.java) |
