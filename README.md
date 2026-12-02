@@ -7,7 +7,7 @@ I practice on [Firecode](https://firecode.io/?ref=gh), which brings problems bac
 ## Progress
 
 13 problems solved · Easy 13 · Medium 0 · Hard 0
-Languages: Java 13 · Patterns: 9 · Last solved: 2026-12-02
+Languages: Java 13 · Patterns: 9 · Last solved: 2026-12-03
 
 ## Solved problems
 
