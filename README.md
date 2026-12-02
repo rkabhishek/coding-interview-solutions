@@ -6,8 +6,8 @@ I practice on [Firecode](https://firecode.io/?ref=gh), which brings problems bac
 
 ## Progress
 
-12 problems solved · Easy 12 · Medium 0 · Hard 0
-Languages: Java 12 · Patterns: 8 · Last solved: 2026-12-02
+13 problems solved · Easy 13 · Medium 0 · Hard 0
+Languages: Java 13 · Patterns: 9 · Last solved: 2026-12-02
 
 ## Solved problems
 
@@ -16,6 +16,7 @@ Languages: Java 12 · Patterns: 8 · Last solved: 2026-12-02
 | [Max Consecutive Ones](https://firecode.io/problems/java/max-consecutive-ones?ref=gh) | Array | Easy | Java | [max-consecutive-ones.java](array/max-consecutive-ones/max-consecutive-ones.java) |
 | [Binary search](https://firecode.io/firelogs/problems/4-binary-search?ref=gh) | Binary search | Easy | Java | [binary-search.java](binary-search/binary-search/binary-search.java) |
 | [Intersection of Two Arrays](https://firecode.io/problems/java/intersection-of-two-arrays?ref=gh) | Binary search | Easy | Java | [intersection-of-two-arrays.java](binary-search/intersection-of-two-arrays/intersection-of-two-arrays.java) |
+| [Number of 1 Bits](https://firecode.io/firelogs/problems/338-counting-set-bits-in-binary?ref=gh) | Bit manipulation | Easy | Java | [number-of-1-bits.java](bit-manipulation/number-of-1-bits/number-of-1-bits.java) |
 | [Ransom Note](https://firecode.io/problems/java/ransom-note?ref=gh) | Hash map | Easy | Java | [ransom-note.java](hash-map/ransom-note/ransom-note.java) |
 | [Reverse Integer](https://firecode.io/firelogs/problems/24-reverse-an-integer?ref=gh) | Math | Easy | Java | [reverse-integer.java](math/reverse-integer/reverse-integer.java) |
 | [Fibonacci Number](https://firecode.io/firelogs/problems/5-nth-fibonacci-number-with-recursion?ref=gh) | Recursion | Easy | Java | [fibonacci-number.java](recursion/fibonacci-number/fibonacci-number.java) |
