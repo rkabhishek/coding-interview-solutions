@@ -6,8 +6,8 @@ I practice on [Firecode](https://firecode.io/?ref=gh), which brings problems bac
 
 ## Progress
 
-15 problems solved · Easy 15 · Medium 0 · Hard 0
-Languages: Java 15 · Patterns: 9 · Last solved: 2026-12-03
+16 problems solved · Easy 16 · Medium 0 · Hard 0
+Languages: Java 16 · Patterns: 9 · Last solved: 2026-12-04
 
 ## Solved problems
 
@@ -19,6 +19,7 @@ Languages: Java 15 · Patterns: 9 · Last solved: 2026-12-03
 | [Intersection of Two Arrays](https://firecode.io/problems/java/intersection-of-two-arrays?ref=gh) | Binary search | Easy | Java | [intersection-of-two-arrays.java](binary-search/intersection-of-two-arrays/intersection-of-two-arrays.java) |
 | [Number of 1 Bits](https://firecode.io/firelogs/problems/338-counting-set-bits-in-binary?ref=gh) | Bit manipulation | Easy | Java | [number-of-1-bits.java](bit-manipulation/number-of-1-bits/number-of-1-bits.java) |
 | [Ransom Note](https://firecode.io/problems/java/ransom-note?ref=gh) | Hash map | Easy | Java | [ransom-note.java](hash-map/ransom-note/ransom-note.java) |
+| [Convert Binary Number in a Linked List to Integer](https://firecode.io/problems/java/convert-binary-number-in-a-linked-list-to-integer?ref=gh) | Math | Easy | Java | [convert-binary-number-in-a-linked-list-to-integer.java](math/convert-binary-number-in-a-linked-list-to-integer/convert-binary-number-in-a-linked-list-to-integer.java) |
 | [Palindrome Number](https://firecode.io/firelogs/problems/28-palindrome-number-tester?ref=gh) | Math | Easy | Java | [palindrome-number.java](math/palindrome-number/palindrome-number.java) |
 | [Reverse Integer](https://firecode.io/firelogs/problems/24-reverse-an-integer?ref=gh) | Math | Easy | Java | [reverse-integer.java](math/reverse-integer/reverse-integer.java) |
 | [Fibonacci Number](https://firecode.io/firelogs/problems/5-nth-fibonacci-number-with-recursion?ref=gh) | Recursion | Easy | Java | [fibonacci-number.java](recursion/fibonacci-number/fibonacci-number.java) |
