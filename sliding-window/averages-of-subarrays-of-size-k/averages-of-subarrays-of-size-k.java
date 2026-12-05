@@ -11,13 +11,13 @@ public class Solution {
         windowSum += arr[i];
     }
 
-    int c = 0;
-    avg[c++] = windowSum / k;
+    int outIndex = 0;
+    avg[outIndex++] = windowSum / k;
 
     for (int i = 1; i <= n - k; i++) {
         windowSum -= arr[i - 1];
         windowSum += arr[i + k - 1];
-        avg[c++] = windowSum / k;
+        avg[outIndex++] = windowSum / k;
     }
 
     return avg;
