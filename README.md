@@ -2,13 +2,6 @@
 
 My solutions to coding interview problems in Java, grouped by pattern: binary search, recursion, string, array. Each one passed the problem's tests when I submitted it.
 
-I practice on [Firecode](https://firecode.io/?ref=gh), which brings problems back on a spaced-repetition schedule.
-
-## Progress
-
-17 problems solved · Easy 17 · Medium 0 · Hard 0
-Languages: Java 17 · Patterns: 10 · Last solved: 2026-12-04
-
 ## Solved problems
 
 | Problem | Pattern | Difficulty | Language | Solution |
@@ -30,3 +23,5 @@ Languages: Java 17 · Patterns: 10 · Last solved: 2026-12-04
 | [First Unique Character in a String](https://firecode.io/firelogs/problems/17-find-the-first-non-duplicate-character-in-the-string?ref=gh) | String | Easy | Java | [first-unique-character-in-a-string.java](string/first-unique-character-in-a-string/first-unique-character-in-a-string.java) |
 | [Is Unique](https://firecode.io/firelogs/problems/1-unique-characters-in-an-ascii-string?ref=gh) | String | Easy | Java | [is-unique.java](string/is-unique/is-unique.java) |
 | [Palindrome String](https://firecode.io/firelogs/problems/2-palindrome-tester?ref=gh) | Two pointers | Easy | Java | [palindrome-string.java](two-pointers/palindrome-string/palindrome-string.java) |
+
+<sub>Problems sourced from [Firecode](https://firecode.io/?ref=gh)</sub>
