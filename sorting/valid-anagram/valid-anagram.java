@@ -11,7 +11,7 @@ public class Solution {
         
     int n = s.length();
 
-    char[] charCount = new char[26];
+    int[] charCount = new int[26];
     
     for (int i = 0; i < n; i++) {
         char sChar = s.charAt(i);
