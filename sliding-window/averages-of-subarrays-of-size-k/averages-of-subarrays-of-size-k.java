@@ -6,20 +6,20 @@ public class Solution {
     int n = arr.length;
     double[] avg = new double[n - k + 1];
 
-    double sum = 0;
+    double widowSum = 0;
     for (int i = 0; i < k; i++) {
-        sum += arr[i];
+        widowSum += arr[i];
     }
-    
+
     int c = 0;
-    avg[c++] = sum / k;
-    
+    avg[c++] = widowSum / k;
+
     for (int i = 1; i <= n - k; i++) {
-        sum -= arr[i - 1];
-        sum += arr[i + k - 1];
-        avg[c++] = sum / k;
+        widowSum -= arr[i - 1];
+        widowSum += arr[i + k - 1];
+        avg[c++] = widowSum / k;
     }
-    
+
     return avg;
   }
 }
