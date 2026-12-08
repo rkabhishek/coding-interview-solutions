@@ -1,6 +1,5 @@
 // Recursive Power (Recursion, Easy)
 // https://firecode.io/problems/java/recursive-power?ref=gh
-// Solved 2026-11-30
 
 public class Solution {
 
