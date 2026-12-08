@@ -7,6 +7,7 @@ My solutions to coding interview problems in Java, grouped by pattern: binary se
 | Problem | Pattern | Difficulty | Language | Solution |
 |---|---|---|---|---|
 | [Max Consecutive Ones](https://firecode.io/problems/java/max-consecutive-ones?ref=gh) | Array | Easy | Java | [max-consecutive-ones.java](array/max-consecutive-ones/max-consecutive-ones.java) |
+| [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Java | [two-sum.java](array/two-sum/two-sum.java) |
 | [Unique Number](https://firecode.io/firelogs/problems/13-find-the-unique-number?ref=gh) | Array | Easy | Java | [unique-number.java](array/unique-number/unique-number.java) |
 | [Binary search](https://firecode.io/firelogs/problems/4-binary-search?ref=gh) | Binary search | Easy | Java | [binary-search.java](binary-search/binary-search/binary-search.java) |
 | [Binary Search](https://firecode.io/problems/java/logarithmic-target-locator?ref=gh) | Binary search | Easy | Java | [logarithmic-target-locator.java](binary-search/logarithmic-target-locator/logarithmic-target-locator.java) |
