@@ -6,12 +6,14 @@ import java.util.Map;
 
 public class Solution {
   public static int[] twoSum(int[] arr, int target) {
+    Map<Integer, Integer> seen = new HashMap<>();
+
     for (int i = 0; i < arr.length; i++) {
-      for (int j = i + 1; j < arr.length; j++) {
-          if (arr[i] + arr[j] == target) {
-              return new int[]{i, j};
-          }
-      }
+        if (seen.containsKey(target - arr[i])) {
+            return new int[]{seen.get(target - arr[i]), i};
+        }
+
+        seen.put(arr[i], i);
     }
 
     return new int[]{};
